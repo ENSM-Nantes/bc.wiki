@@ -64,7 +64,7 @@ Ci-dessous la liste des logiciels et OS utilisés pour le fonctionnement du simu
 
 ### Bridge-Command
 
-Le logiciel Bridge-Command (BC) est utilisé pour réaliser la simulation de navigation, pour plus d'info sur BC voir [Architecture Bridge-Command](Projets/ArchBC). Ce logiciel est exécutée sur *viewC*, *viewL*, *viewR*, *radar* et *controls*
+Le logiciel Bridge-Command (BC) est utilisé pour réaliser la simulation de navigation, pour plus d'info sur BC voir [Architecture Bridge-Command](ArchBC). Ce logiciel est exécutée sur *viewC*, *viewL*, *viewR*, *radar* et *controls*
 
 ### OpenPlotter
 

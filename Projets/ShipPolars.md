@@ -14,7 +14,7 @@ Cette application sert à afficher en temps réel la force vélique générée p
 
 ShipPolars vient récupérer une polaire au format ".nc" provenant de l'outil https://www.shiplify.io et l'envoi à la *viewC* afin que Bridge-Command puisse en extraire les données de vent.
   
-Le logiciel Bridge-Command envoi les infos de vent via le message "OS" (voir la section [Archi réseau](Projets/ArchNetBC) pour plus d'info) à ShipPolars afin d'afficher dynamiquement sur la polaire la force générée.
+Le logiciel Bridge-Command envoi les infos de vent via le message "OS" (voir la section [Archi réseau](ArchNetBC) pour plus d'info) à ShipPolars afin d'afficher dynamiquement sur la polaire la force générée.
 
 ## Schéma
 

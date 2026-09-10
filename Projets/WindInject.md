@@ -13,7 +13,7 @@ Cette application sert à injecter des données de vent via des fichiers GRIBs.
 
 WindInject vient lire le fichier GRIB correspondant à une météo pour une zone de navigation donnée.
   
-Le logiciel Bridge-Command envoi sa position via le message "OS" (voir la section [Archi réseau](Projets/ArchNetBC) pour plus d'info) à WindInject qui lui retourne via le message "WI" les données de vent correspondants à cette position.
+Le logiciel Bridge-Command envoi sa position via le message "OS" (voir la section [Archi réseau](ArchNetBC) pour plus d'info) à WindInject qui lui retourne via le message "WI" les données de vent correspondants à cette position.
 
 ## Schéma
 

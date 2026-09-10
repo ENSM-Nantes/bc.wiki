@@ -1,3 +1,3 @@
 # Procédures
 
-- [Effectuer un redémarrage matériel](Procedures/HardReboot)
+- [Effectuer un redémarrage matériel](HardReboot)

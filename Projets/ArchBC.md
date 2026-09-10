@@ -46,8 +46,8 @@ C'est le binaire permettant la réunion des joueurs voulant participer à une se
 
 ### bridgecommand-es
 
-Il s'agit du serveur Enet permettant la communication entre tous les clients BC. Il n'est pas lancé automatiquement, mais peut-être lancé à chaque démarrage de BC via un script (voir [Lancer un script dans BC](Technique/ScripstBC))  
-Pour plus d'info sur l'architecture réseau de la suite BC voir [Architecture réseau Bridge-Command](Projets/ArchNetBC)
+Il s'agit du serveur Enet permettant la communication entre tous les clients BC. Il n'est pas lancé automatiquement, mais peut-être lancé à chaque démarrage de BC via un script (voir [Lancer un script dans BC](ScripstBC))  
+Pour plus d'info sur l'architecture réseau de la suite BC voir [Architecture réseau Bridge-Command](ArchNetBC)
 
 ### bridgecommand-ed
 
