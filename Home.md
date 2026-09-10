@@ -1,3 +1,5 @@
+# Wiki-SOMOS
+
 Bienvenue sur **Wiki-SOMOS**, le Wiki dédié au projet SOMOS.
 
 Ce wiki est conçu pour centraliser les informations, spécifications, notes techniques et procédures utiles au projet SOMOS.
