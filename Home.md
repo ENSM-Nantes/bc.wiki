@@ -21,5 +21,6 @@ Utilisez le menu latéral (ou les liens ci-dessous) pour accéder aux principale
   1. [Lancer un script dans Bridge-Command](ScripstBC)
   1. [Configurer les écrans secondaires dans Bridge-Command](MultiScreensBC)
   1. [Calibrage des joysticks](Joysticks)
+  1. [Configurer BC + ShipPolars](ConfigBC_ShipPolars)
 - [Procédures](Procedures)
   1. [Effectuer un redémarrage matériel](HardReboot)
