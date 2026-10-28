@@ -1,3 +1,5 @@
+**Français** · [English](SimuSOMOS-en) · [Español](SimuSOMOS-es)
+
 # Simulateur SOMOS
 
 Cette section décrit le simulateur de navigation SOMOS présent dans les locaux de l'ENSM-Nantes.

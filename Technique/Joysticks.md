@@ -1,3 +1,5 @@
+**Français** · [English](Joysticks-en) · [Español](Joysticks-es)
+
 # Calibrage des joysticks
 
 Via le menu *Settings*, il est possible de calibrer les joysticks qui définissent la barre, les moteurs tribord/bâbord et les propulseurs d'étraves.

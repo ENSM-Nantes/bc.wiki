@@ -1,3 +1,5 @@
+**Français** · [English](Home-en) · [Español](Home-es)
+
 # Wiki-SOMOS
 
 Bienvenue sur **Wiki-SOMOS**, le Wiki dédié au projet SOMOS.

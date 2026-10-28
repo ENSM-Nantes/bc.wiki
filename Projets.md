@@ -1,3 +1,5 @@
+**Français** · [English](Projets-en) · [Español](Projets-es)
+
 # Spécifications
 
 - [Simulateur SOMOS ENSM-Nantes](SimuSOMOS)

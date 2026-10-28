@@ -1,3 +1,5 @@
+**Français** · [English](WindInject-en) · [Español](WindInject-es)
+
 # WindInject
 
 Cette section spécifie l'application [WindInject](https://github.com/ENSM-Nantes/WindInject).

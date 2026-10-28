@@ -1,3 +1,5 @@
+**Français** · [English](MultiScreensBC-en) · [Español](MultiScreensBC-es)
+
 # Configurer les écrans secondaires dans Bridge-Command
 
 Pour utiliser une configuration en multi écrans sur BC, il faut au préalable s'assurer que le serveur Enet sera bien exécuté à chaque lancement de simulation, voir [Lancer un script dans BC](ScripstBC).

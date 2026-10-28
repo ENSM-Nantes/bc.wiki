@@ -1,3 +1,5 @@
+**Français** · [English](ScripstBC-en) · [Español](ScripstBC-es)
+
 # Scripts dans Bridge-Command
 
 Il est possible d'éxécuter des scripts au démarrage et à la fermeture de *bridgecommand-bc*.  

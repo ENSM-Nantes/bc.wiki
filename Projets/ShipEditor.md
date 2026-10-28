@@ -1,3 +1,5 @@
+**Français** · [English](ShipEditor-en) · [Español](ShipEditor-es)
+
 # ShipEditor
 
 Cette section spécifie l'application [ShipEditor ](https://github.com/ENSM-Nantes/ShipEditor).

@@ -1,3 +1,5 @@
+**Français** · [English](ShipPolars-en) · [Español](ShipPolars-es)
+
 # ShipPolars
 
 Cette section spécifie l'application [ShipPolars ](https://github.com/ENSM-Nantes/ShipPolars).

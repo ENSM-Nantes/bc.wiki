@@ -1,3 +1,5 @@
+**Français** · [English](HardReboot-en) · [Español](HardReboot-es)
+
 # Effectuer un redémarrage matériel
 
 Chaque Raspberry-Pi 5 est relié à un bouton de marche/arrêt, voir ci-dessous : 

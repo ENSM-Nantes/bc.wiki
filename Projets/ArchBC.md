@@ -1,3 +1,5 @@
+**Français** · [English](ArchBC-en) · [Español](ArchBC-es)
+
 # Architecture Bridge-Command SOMOS
 
 Cette section définit l’écosystème Bridge-Command (BC).  

@@ -1,3 +1,5 @@
+**Français** · [English](ArchNetBC-en) · [Español](ArchNetBC-es)
+
 # Architecture réseau du simulateur
 
 Cette section définit l'architecture réseau qui régit le simulateur SOMOS.
